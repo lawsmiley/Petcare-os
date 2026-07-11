@@ -1,31 +1,27 @@
 # Petcare OS
 
-A modern platform for managing pet health, appointments, and daily care - built to keep everything your pet needs in one place.
+A modern platform for managing pet health, appointments, and daily care.
 
 ## Overview
 
-**Petcare OS** helps pet owners and caregivers track health records, schedule vet visits, manage medications, and stay on top of daily routines. Think of it as an operating system for your pet's wellbeing.
+Petcare OS helps pet owners and caregivers track health records, schedule vet visits, manage medications, and stay on top of daily routines.
 
 ## Features
 
-- **Health records** - Vaccinations, allergies, medical history, and vet notes in one profile
-- **Appointment scheduling** - Vet visits, grooming, and check-ups with reminders
-- **Medication tracking** - Dosages, schedules, and refill alerts
-- **Daily care logs** - Feeding, exercise, weight, and behavior notes
-- **Multi-pet support** - Manage all your pets from a single dashboard
+- Health records — vaccinations, allergies, medical history, and vet notes
+- Appointment scheduling — vet visits, grooming, and check-ups with reminders
+- Medication tracking — dosages, schedules, and refill alerts
+- Daily care logs — feeding, exercise, weight, and behavior notes
+- Multi-pet support — manage all your pets from one dashboard
 
 ## Getting Started
-
-> Project setup instructions will be added as development begins.
 
 ```bash
 git clone https://github.com/lawsmiley/Petcare-os.git
 cd Petcare-os
 ```
 
-## Tech Stack
-
-_To be announced._
+Setup instructions will be added as development begins.
 
 ## Roadmap
 
@@ -37,18 +33,16 @@ _To be announced._
 
 ## Contributing
 
-Contributions are welcome. Feel free to open an issue or submit a pull request.
-
 1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit --trailer "Co-authored-by: Cursor <cursoragent@cursor.com>" -m "Add your feature"`)
-4. Push to the branch (`git push origin feature/your-feature`)
+2. Create a feature branch: `git checkout -b feature/your-feature`
+3. Commit your changes: `git commit --trailer "Co-authored-by: Cursor <cursoragent@cursor.com>" -m "Add your feature"`
+4. Push to the branch: `git push origin feature/your-feature`
 5. Open a pull request
 
 ## License
 
-_To be determined._
+To be determined.
 
-## Contact
+## Repository
 
-**Repository:** [github.com/lawsmiley/Petcare-os](https://github.com/lawsmiley/Petcare-os)
+https://github.com/lawsmiley/Petcare-os
